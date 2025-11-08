@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Todo App</title>
+
+  <style>
+    body {
+     margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  background: linear-gradient(135deg, #0066ff, #00d4ff);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+    }
+
+    .container {
+      background: white;
+      width: 380px;
+      padding: 25px;
+      border-radius: 8px;
+      box-shadow: 0 0 12px rgba(0,0,0,0.15);
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 20px;
+      font-size: 24px;
+      font-weight: 600;
+    }
+
+    #input {
+      width: 70%;
+      padding: 8px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      outline: none;
+    }
+
+    button {
+      padding: 8px 10px;
+      cursor: pointer;
+      border: none;
+      border-radius: 4px;
+      background: #007bff;
+      color: white;
+      transition: 0.2s;
+    }
+
+    button:hover {
+      background: #005fcc;
+    }
+
+    ol {
+      margin-top: 18px;
+      padding-left: 18px;
+    }
+
+    li {
+      margin: 8px 0;
+      background: #fafafa;
+      padding: 8px;
+      border-radius: 4px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    li button {
+      margin-left: 5px;
+      background: #dc3545;
+    }
+
+    li button:hover {
+      background: #a71d2a;
+    }
+
+    li button:nth-child(2) {
+      background: #6c757d;
+    }
+
+    li button:nth-child(2):hover {
+      background: #4e555b;
+    }
+  </style>
+
+</head>
+<body>
+
+  <div class="container">
+    <h1>Welcome to Todo-App</h1>
+
+    <input type="text" placeholder="Type your Todo" id="input">
+    <button onclick="addTodo()">Add</button>
+
+    <ol id="ol"></ol>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
